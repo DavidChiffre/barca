@@ -18,6 +18,12 @@
       "note": { "en": "Two hours before departure", "ro": "Cu doua ore inainte" }
     },
     {
+      "id": "stn",
+      "name": { "en": "London Stansted", "ro": "Londra Stansted" },
+      "lat": 51.8860, "lng": 0.2389,
+      "note": { "en": "Mid Stay car park, then the transfer bus to the terminal", "ro": "Parcarea Mid Stay, apoi autobuzul spre terminal" }
+    },
+    {
       "id": "bgy",
       "name": { "en": "Bergamo Airport", "ro": "Aeroportul Bergamo" },
       "lat": 45.6690, "lng": 9.7004,
@@ -145,14 +151,15 @@
     {
       "id": "glen-stansted",
       "day": "2026-12-16",
-      "depart": "18:00",
-      "arrive": "21:00",
+      "depart": "19:00",
+      "departTz": "Europe/London",
+      "arrive": "22:00",
       "approximate": true,
       "mode": "plane",
-      "title": { "en": "Glen: Ryanair to Bergamo", "ro": "Glen: Ryanair spre Bergamo" },
-      "from": "bgy",
+      "title": { "en": "Glen: Ryanair FR2734 to Bergamo", "ro": "Glen: Ryanair FR2734 spre Bergamo" },
+      "from": "stn",
       "to": "bgy",
-      "notes": { "en": "Flight number and times still to add. Glen waits at arrivals for Anca.\n\nPARKING (booked): Stansted Mid Stay, in Wed 16 Dec 15:00, out Tue 22 Dec 01:00, 68.99 GBP. Entrance off Bassington Roundabout, Thremhall Avenue, CM24 1PZ. Number-plate barrier: keep the ticket it gives you, you need it to get out. Transfer bus to the terminal. Bring the booking confirmation. Up to 6 hours free overstay at the car park's discretion if the flight home is late.", "ro": "Numărul zborului și orele încă de adăugat. Glen o așteaptă pe Anca la sosiri.\n\nPARCARE (rezervată): Stansted Mid Stay, intrare mie 16 dec 15:00, ieșire mar 22 dec 01:00, 68,99 GBP." },
+      "notes": { "en": "FR2734 Stansted to Bergamo. Times are approximate: confirm them in the Ryanair app and update this card. Glen waits at arrivals for Anca.\n\nPARKING (booked): Stansted Mid Stay, in Wed 16 Dec 15:00, out Tue 22 Dec 01:00, 68.99 GBP. Entrance off Bassington Roundabout, Thremhall Avenue, CM24 1PZ. Number-plate barrier: keep the ticket it gives you, you need it to get out. Transfer bus to the terminal. Bring the booking confirmation. Up to 6 hours free overstay at the car park's discretion if the flight home is late.", "ro": "FR2734 Stansted - Bergamo. Orele sunt aproximative: verificați în aplicația Ryanair. Glen o așteaptă pe Anca la sosiri.\n\nPARCARE (rezervată): Stansted Mid Stay, intrare mie 16 dec 15:00, ieșire mar 22 dec 01:00, 68,99 GBP." },
       "ticket": "ryanair-glen",
       "bookingUrl": "https://www.ryanair.com"
     },
@@ -351,6 +358,21 @@
       "notes": { "en": "Lands 01:10 Tuesday, Timișoara time (an hour ahead of Italy). Nearly four hours at the airport after the coach: eat landside, then security. ID card is fine.", "ro": "Aterizează la 01:10 marți, ora Timișoarei (cu o oră înaintea Italiei). Aproape patru ore în aeroport după autocar: mâncați înainte de control, apoi securitatea. Cartea de identitate e suficientă." },
       "ticket": "w4-3552-return",
       "bookingUrl": "https://wizzair.com"
+    },
+    {
+      "id": "fr2739",
+      "day": "2026-12-21",
+      "depart": "22:25",
+      "arrive": "23:30",
+      "arriveTz": "Europe/London",
+      "approximate": true,
+      "mode": "plane",
+      "title": { "en": "Glen: Ryanair FR2739 to Stansted", "ro": "Glen: Ryanair FR2739 spre Stansted" },
+      "from": "bgy",
+      "to": "stn",
+      "notes": { "en": "Times are approximate: confirm them in the Ryanair app and update this card. Digital boarding pass in the Ryanair app only. Car park exit booked to 01:00, with up to 6 hours free overstay at the car park's discretion.", "ro": "Orele sunt aproximative: verificați în aplicația Ryanair. Biletul de îmbarcare doar în aplicația Ryanair." },
+      "ticket": "ryanair-glen",
+      "bookingUrl": "https://www.ryanair.com"
     }
   ],
   "phrases": [
@@ -441,20 +463,34 @@
       }
     },
     "glen-stansted": {
-      "flightNumber": null,
+      "flightNumber": "FR2734",
       "airline": "Ryanair",
       "aircraft": null,
-      "duration": null,
+      "duration": "2h 05m",
       "passenger": { "en": "Glen", "ro": "Glen" },
-      "from": { "code": null, "city": { "en": "TBD", "ro": "De stabilit" } },
+      "from": { "code": "STN", "city": { "en": "London Stansted", "ro": "Londra Stansted" } },
       "to": { "code": "BGY", "city": { "en": "Bergamo", "ro": "Bergamo" } },
       "tracking": {
-        "ryanair": "https://www.ryanair.com"
+        "fr24": "https://www.flightradar24.com/data/flights/fr2734",
+        "flightaware": "https://www.flightaware.com/live/flight/RYR2734"
+      }
+    },
+    "fr2739": {
+      "flightNumber": "FR2739",
+      "airline": "Ryanair",
+      "aircraft": null,
+      "duration": "2h 05m",
+      "passenger": { "en": "Glen", "ro": "Glen" },
+      "from": { "code": "BGY", "city": { "en": "Bergamo", "ro": "Bergamo" } },
+      "to": { "code": "STN", "city": { "en": "London Stansted", "ro": "Londra Stansted" } },
+      "tracking": {
+        "fr24": "https://www.flightradar24.com/data/flights/fr2739",
+        "flightaware": "https://www.flightaware.com/live/flight/RYR2739"
       }
     }
   },
   "walletItems": [
-    { "id": "ryanair-glen", "stepId": "glen-stansted", "label": { "en": "Ryanair — Glen", "ro": "Ryanair — Glen" } },
+    { "id": "ryanair-glen", "stepId": "glen-stansted", "label": { "en": "Ryanair FR2734 / FR2739 — Glen", "ro": "Ryanair FR2734 / FR2739 — Glen" } },
     { "id": "w4-3551", "stepId": "w4-3551", "label": { "en": "Wizz Air W4 3551 — Anca", "ro": "Wizz Air W4 3551 — Anca" } },
     { "id": "hotel-milan", "stepId": "hotel-checkin", "label": { "en": "Bergamo hotel booking", "ro": "Rezervare hotel Bergamo" } },
     { "id": "trenord", "stepId": "trenord-bergamo-milano", "label": { "en": "Trenord Bergamo → Milano Centrale", "ro": "Trenord Bergamo → Milano Centrale" } },
