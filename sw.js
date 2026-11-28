@@ -1,4 +1,4 @@
-const CACHE = 'barca-v16';
+const CACHE = 'barca-v17';
 const TILES = 'barca-tiles-v1';
 const SHELL = [
   './',
@@ -60,7 +60,12 @@ self.addEventListener('fetch', e => {
     return;
   }
 
-  if (url.hostname === 'api.open-meteo.com' || url.hostname.endsWith('supabase.co')) {
+  if (url.origin === self.location.origin && url.pathname.startsWith('/api/')) {
+    e.respondWith(fetch(e.request));
+    return;
+  }
+
+  if (url.hostname === 'api.open-meteo.com') {
     e.respondWith(fetch(e.request).catch(() => caches.match(e.request)));
     return;
   }
