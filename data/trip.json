@@ -151,15 +151,14 @@
     {
       "id": "glen-stansted",
       "day": "2026-12-16",
-      "depart": "19:00",
+      "depart": "18:25",
       "departTz": "Europe/London",
-      "arrive": "22:00",
-      "approximate": true,
+      "arrive": "21:30",
       "mode": "plane",
       "title": { "en": "Glen: Ryanair FR2734 to Bergamo", "ro": "Glen: Ryanair FR2734 spre Bergamo" },
       "from": "stn",
       "to": "bgy",
-      "notes": { "en": "FR2734 Stansted to Bergamo. Times are approximate: confirm them in the Ryanair app and update this card. Glen waits at arrivals for Anca.\n\nPARKING (booked): Stansted Mid Stay, in Wed 16 Dec 15:00, out Tue 22 Dec 01:00, 68.99 GBP. Entrance off Bassington Roundabout, Thremhall Avenue, CM24 1PZ. Number-plate barrier: keep the ticket it gives you, you need it to get out. Transfer bus to the terminal. Bring the booking confirmation. Up to 6 hours free overstay at the car park's discretion if the flight home is late.", "ro": "FR2734 Stansted - Bergamo. Orele sunt aproximative: verificați în aplicația Ryanair. Glen o așteaptă pe Anca la sosiri.\n\nPARCARE (rezervată): Stansted Mid Stay, intrare mie 16 dec 15:00, ieșire mar 22 dec 01:00, 68,99 GBP." },
+      "notes": { "en": "FR2734 Stansted 18:25 (UK) to Bergamo, landing about 21:30 Italian time (usual 2h05 flight). Anca lands 22:00: Glen waits at arrivals. Digital boarding pass in the Ryanair app only.\n\nPARKING (booked): Stansted Mid Stay, in Wed 16 Dec 15:00, out Tue 22 Dec 01:00, 68.99 GBP. Entrance off Bassington Roundabout, Thremhall Avenue, CM24 1PZ. Number-plate barrier: keep the ticket it gives you, you need it to get out. Transfer bus to the terminal. Bring the booking confirmation. Up to 6 hours free overstay at the car park's discretion if the flight home is late.", "ro": "FR2734 Stansted 18:25 (ora UK) - Bergamo, aterizare ~21:30 ora Italiei. Anca aterizează la 22:00: Glen o așteaptă pe Anca la sosiri.\n\nPARCARE (rezervată): Stansted Mid Stay, intrare mie 16 dec 15:00, ieșire mar 22 dec 01:00, 68,99 GBP." },
       "ticket": "ryanair-glen",
       "bookingUrl": "https://www.ryanair.com"
     },
@@ -362,15 +361,14 @@
     {
       "id": "fr2739",
       "day": "2026-12-21",
-      "depart": "22:25",
-      "arrive": "23:30",
+      "depart": "22:10",
+      "arrive": "23:15",
       "arriveTz": "Europe/London",
-      "approximate": true,
       "mode": "plane",
       "title": { "en": "Glen: Ryanair FR2739 to Stansted", "ro": "Glen: Ryanair FR2739 spre Stansted" },
       "from": "bgy",
       "to": "stn",
-      "notes": { "en": "Times are approximate: confirm them in the Ryanair app and update this card. Digital boarding pass in the Ryanair app only. Car park exit booked to 01:00, with up to 6 hours free overstay at the car park's discretion.", "ro": "Orele sunt aproximative: verificați în aplicația Ryanair. Biletul de îmbarcare doar în aplicația Ryanair." },
+      "notes": { "en": "Departs Bergamo 22:10, lands Stansted about 23:15 UK time (usual 2h05 flight). After the 18:40 coach, about 3.5 hours at the airport. Digital boarding pass in the Ryanair app only. Car park exit booked to 01:00, with up to 6 hours free overstay at the car park's discretion.", "ro": "Plecare din Bergamo 22:10, aterizare la Stansted ~23:15 ora UK. Biletul de îmbarcare doar în aplicația Ryanair." },
       "ticket": "ryanair-glen",
       "bookingUrl": "https://www.ryanair.com"
     }
