@@ -1,11 +1,11 @@
 {
   "trip": "Barca",
-  "version": "2026-10-15",
+  "version": "2026-11-28",
   "defaultTimezone": "Europe/Rome",
   "days": [
     { "date": "2026-12-16", "label": { "en": "Fly in", "ro": "Zborul" }, "journey": "A" },
     { "date": "2026-12-17", "label": { "en": "Train to Les Houches", "ro": "Trenul spre Les Houches" }, "journey": "A" },
-    { "date": "2026-12-18", "label": { "en": "Les Houches", "ro": "Les Houches" }, "rest": true },
+    { "date": "2026-12-18", "label": { "en": "Annecy", "ro": "Annecy" }, "rest": true },
     { "date": "2026-12-19", "label": { "en": "Les Houches", "ro": "Les Houches" }, "rest": true },
     { "date": "2026-12-20", "label": { "en": "Les Houches", "ro": "Les Houches" }, "rest": true },
     { "date": "2026-12-21", "label": { "en": "Return", "ro": "Intoarcerea" }, "journey": "C" }
@@ -22,6 +22,30 @@
       "name": { "en": "Bergamo Airport", "ro": "Aeroportul Bergamo" },
       "lat": 45.6690, "lng": 9.7004,
       "note": { "en": "Coach bays outside arrivals", "ro": "Statiile de autocar in fata sosirilor" }
+    },
+    {
+      "id": "bergamo-hotel",
+      "name": { "en": "Best Western Hotel Piemontese, Bergamo", "ro": "Best Western Hotel Piemontese, Bergamo" },
+      "lat": 45.6914, "lng": 9.6755,
+      "note": { "en": "Piazza Marconi 11, opposite the railway station. +39 035 242 629", "ro": "Piazza Marconi 11, vizavi de gară. +39 035 242 629" }
+    },
+    {
+      "id": "bergamo-gare",
+      "name": { "en": "Bergamo railway station", "ro": "Gara Bergamo" },
+      "lat": 45.6906, "lng": 9.6750,
+      "note": { "en": "Across Piazza Marconi from the hotel. The airport bus also stops here.", "ro": "Peste Piazza Marconi de la hotel. Aici oprește și autobuzul de la aeroport." }
+    },
+    {
+      "id": "annecy-gare",
+      "name": { "en": "Annecy station", "ro": "Gara Annecy" },
+      "lat": 45.9020, "lng": 6.1218,
+      "note": { "en": "About 10 min on foot to the old town", "ro": "Aproximativ 10 min pe jos până în orașul vechi" }
+    },
+    {
+      "id": "annecy-vieille-ville",
+      "name": { "en": "Annecy old town — Palais de l'Isle", "ro": "Orașul vechi Annecy — Palais de l'Isle" },
+      "lat": 45.8987, "lng": 6.1290,
+      "note": { "en": "Canals, château, lakeside quays and the Noël des Alpes Christmas market", "ro": "Canale, castel, cheiurile lacului și târgul de Crăciun Noël des Alpes" }
     },
     {
       "id": "milano-piazza",
@@ -145,44 +169,58 @@
       "notes": { "en": "Airbus A320neo, 1h50. Cabin bags only saves time at the carousel. ID card is fine — Italy is Schengen.", "ro": "Airbus A320neo, 1h50. Doar bagaj de cabina. Carte de identitate — Italia e Schengen." },
       "ticket": "w4-3551",
       "bookingUrl": "https://wizzair.com",
-      "planB": { "en": "Flight delayed? Coaches into Milan run until around midnight.", "ro": "Zborul intarzie? Autocarele spre Milano circula pana pe la miezul noptii." }
+      "planB": { "en": "Flight delayed? The ATB airport bus runs until about midnight; a taxi to the hotel is about 20 EUR.", "ro": "Zborul întârzie? Autobuzul ATB circulă până pe la miezul nopții; un taxi până la hotel costă ~20 EUR." }
     },
     {
       "id": "coach-bgy-milan",
       "day": "2026-12-16",
       "depart": "22:20",
-      "arrive": "23:15",
+      "arrive": "22:35",
       "approximate": true,
       "mode": "coach",
-      "title": { "en": "Airport coach to Milano Centrale", "ro": "Autocar aeroport — Milano Centrale" },
+      "title": { "en": "ATB airport bus to Bergamo station", "ro": "Autobuzul ATB spre gara Bergamo" },
       "from": "bgy",
-      "to": "milano-piazza",
-      "notes": { "en": "Flibco, Terravision or Autostradale. Bus bays outside arrivals. Every 20-30 min, about 8-12 EUR each.", "ro": "Flibco, Terravision sau Autostradale. Statii de autocar la iesirea din sosiri. La fiecare 20-30 min, ~8-12 EUR/pers." },
-      "bookingUrl": "https://www.flibco.com"
+      "to": "bergamo-gare",
+      "notes": { "en": "ATB Line 1 from outside arrivals, about 15 min, 3 EUR. Buy in the ATB Mobile app. Every 20-30 min. Get off at the railway station: the hotel is across the square.", "ro": "ATB Linia 1 din fața sosirilor, ~15 min, 3 EUR. Bilet în aplicația ATB Mobile. La fiecare 20-30 min. Coborâți la gară: hotelul e peste piață." },
+      "bookingUrl": "https://www.atb.bergamo.it"
     },
     {
       "id": "hotel-checkin",
       "day": "2026-12-16",
-      "arrive": "23:25",
+      "arrive": "22:40",
       "approximate": true,
       "mode": "hotel",
-      "title": { "en": "Check in to hotel", "ro": "Check-in la hotel" },
-      "from": "milano-piazza",
-      "to": "milan-hotel",
-      "notes": { "en": "A short walk from the station. Look for 24-hour reception.", "ro": "La cativa pasi de gara. Cauta receptie non-stop." },
+      "title": { "en": "Check in: Best Western Hotel Piemontese", "ro": "Check-in: Best Western Hotel Piemontese" },
+      "from": "bergamo-gare",
+      "to": "bergamo-hotel",
+      "notes": { "en": "Piazza Marconi 11, opposite the station. Late arrival: let the hotel know you arrive after 22:30. One night.", "ro": "Piazza Marconi 11, vizavi de gară. Sosire târzie: anunțați hotelul că ajungeți după 22:30. O noapte." },
       "ticket": "hotel-milan",
       "bookingUrl": "https://www.booking.com"
     },
     {
       "id": "breakfast",
       "day": "2026-12-17",
-      "depart": "06:15",
+      "depart": "04:45",
       "approximate": true,
       "mode": "walk",
-      "title": { "en": "Coffee and breakfast", "ro": "Cafea si mic dejun" },
-      "from": "milan-hotel",
+      "title": { "en": "Walk to Bergamo station", "ro": "Pe jos până la gara Bergamo" },
+      "from": "bergamo-hotel",
+      "to": "bergamo-gare",
+      "notes": { "en": "Out of the hotel door, straight across Piazza Marconi: the station is the building facing you, about 2 min. Leave by 04:45 for the 05:00 train. Breakfast won't be served this early: coffee and a pastry at Milano Centrale before the 07:09. Platform is on the departure board inside.", "ro": "Ieșiți din hotel și traversați Piazza Marconi: gara e clădirea din fața voastră, ~2 min. Plecați la 04:45 pentru trenul de 05:00. Micul dejun nu se servește atât de devreme: cafea și un croissant la Milano Centrale înainte de 07:09. Peronul e pe panoul de plecări din gară." }
+    },
+    {
+      "id": "trenord-bergamo-milano",
+      "day": "2026-12-17",
+      "depart": "05:00",
+      "arrive": "05:50",
+      "mode": "train",
+      "title": { "en": "Trenord to Milano Centrale", "ro": "Trenord spre Milano Centrale" },
+      "from": "bergamo-gare",
       "to": "milano-centrale",
-      "notes": { "en": "Up early. Coffee at the station or the hotel.", "ro": "Trezire devreme. Cafea la gara sau la hotel." }
+      "notes": { "en": "First train of the day, direct, about 50 min, about 5.50 EUR each, 2nd class. NOT on the SBB ticket: buy in the Trenord app the night before. Recheck the time after the mid-December timetable change.", "ro": "Primul tren al zilei, direct, ~50 min, ~5,50 EUR/pers., clasa a 2-a. NU e inclus în biletul SBB: cumpărați-l în aplicația Trenord cu o seară înainte. Verificați ora după schimbarea de mers din mijlocul lui decembrie." },
+      "ticket": "trenord",
+      "bookingUrl": "https://www.trenord.it/en/",
+      "planB": { "en": "Missed it? 06:02 arrives 06:50: only 19 min before the 07:09, and the SBB Saver can't be changed. Taxi to Milan is the last resort.", "ro": "L-ați pierdut? Trenul de 06:02 ajunge la 06:50: doar 19 min înainte de 07:09, iar biletul SBB Saver nu se poate schimba. Taxiul până la Milano e ultima soluție." }
     },
     {
       "id": "ec60",
@@ -251,13 +289,18 @@
       "notes": { "en": "Check in, collect the Carte d'Hote, shop at Carrefour. The afternoon is yours.", "ro": "Check-in, colecteaza Carte d'Hote, cumparaturi la Carrefour. Dupa-amiaza e a voastra." }
     },
     {
-      "id": "mountain-1",
+      "id": "annecy",
       "day": "2026-12-18",
-      "mode": "mountain",
-      "title": { "en": "Explore Les Houches", "ro": "Exploreaza Les Houches" },
-      "from": "les-houches-stay",
-      "to": "les-houches-stay",
-      "notes": { "en": "Les Houches ski area opens Dec 19 — today try the Tramway du Mont Blanc to Bellevue (1800 m), snowshoe in the valley, or warm up at the Deep Nature Spa (heated pool, sauna, Nordic baths). Brévent/Flégère and Grands Montets ski areas are open if you want to ski. Carrefour for supplies.", "ro": "Domeniul schiabil Les Houches se deschide pe 19 dec — azi incearca Tramvaiul Mont Blanc spre Bellevue (1800 m), plimbare cu rachete in vale, sau incalzire la Deep Nature Spa (piscina, sauna, bai nordice). Brévent/Flégère si Grands Montets sunt deschise daca vrei sa schiezi. Carrefour pentru provizii." }
+      "depart": "09:14",
+      "arrive": "11:16",
+      "approximate": true,
+      "mode": "train",
+      "title": { "en": "Day in Annecy", "ro": "O zi la Annecy" },
+      "from": "les-houches-gare",
+      "to": "annecy-gare",
+      "notes": { "en": "OUT: 09:14 Les Houches, change at Saint-Gervais-Le Fayet (9 min) and La Roche-sur-Foron (5 min), arrive Annecy 11:16. About 2h. Earlier option 08:13, arrives 10:16. Trains leave Les Houches at about :14 every hour.\n\nIN ANNECY: 10 min walk from the station to the old town. Palais de l'Isle, the canals along the Thiou, the château above the old town, lunch by the lake. Noël des Alpes Christmas market runs 26 Nov to 3 Jan: nearly 200 chalets across the old town, the quays and the Jardins de l'Europe, ice rink by the lake, free entry. Stay for the lights after dark, about 17:00.\n\nBACK: trains at :44 past the hour, about 2h09, same two changes in reverse. 16:44 arrives Les Houches 18:53; 17:44 arrives 19:53. LAST TRAIN 18:44, arrives 20:53.\n\nTICKETS: not covered by the Carte d'Hôte (it stops at Servoz). Buy a through ticket Les Houches to Annecy in the SNCF Connect app, about 20-21 EUR each way per person. Times are from the current timetable; recheck after the mid-December timetable change.", "ro": "DUS: 09:14 Les Houches, schimbare la Saint-Gervais-Le Fayet (9 min) și La Roche-sur-Foron (5 min), sosire Annecy 11:16. Aproximativ 2h. Variantă mai devreme 08:13, sosire 10:16. Trenurile pleacă din Les Houches la :14 în fiecare oră.\n\nLA ANNECY: 10 min pe jos de la gară până în orașul vechi. Palais de l'Isle, canalele de pe Thiou, castelul de deasupra orașului vechi, prânz lângă lac. Târgul de Crăciun Noël des Alpes, 26 nov - 3 ian: aproape 200 de căsuțe în orașul vechi, pe chei și în Jardins de l'Europe, patinoar lângă lac, intrare liberă. Rămâneți pentru lumini după ce se întunecă, pe la 17:00.\n\nÎNTORS: trenuri la :44, ~2h09, aceleași două schimbări invers. 16:44 ajunge în Les Houches la 18:53; 17:44 ajunge la 19:53. ULTIMUL TREN 18:44, sosire 20:53.\n\nBILETE: Carte d'Hôte nu e valabilă (se oprește la Servoz). Cumpărați bilet direct Les Houches - Annecy în aplicația SNCF Connect, ~20-21 EUR pe sens de persoană. Orele sunt din mersul actual; verificați după schimbarea de mers din mijlocul lui decembrie." },
+      "bookingUrl": "https://www.sncf-connect.com/train/horaires/les-houches/annecy",
+      "planB": { "en": "Missed the 18:44? There is no later train. Taxi or BlaBlaCar ride-share back up the valley; set off from Annecy by 18:30 to be safe.", "ro": "Ați pierdut trenul de 18:44? Nu mai e altul. Taxi sau BlaBlaCar până în vale; plecați spre gară până la 18:30 ca să fiți siguri." }
     },
     {
       "id": "chamonix-trip",
@@ -282,15 +325,17 @@
     {
       "id": "return",
       "day": "2026-12-21",
-      "depart": "08:00",
+      "depart": "13:30",
+      "arrive": "18:40",
       "approximate": true,
       "mode": "coach",
-      "title": { "en": "Return to Bergamo", "ro": "Intoarcere la Bergamo" },
+      "title": { "en": "BlaBlaCar Bus to Bergamo airport (NOT YET BOOKED)", "ro": "BlaBlaCar Bus spre aeroportul Bergamo (ÎNCĂ NEREZERVAT)" },
       "from": "chamonix-sud",
       "to": "bgy",
-      "notes": { "en": "TODO: update with return journey details. Options: FlixBus direct from Chamonix, or train back through Switzerland.", "ro": "De actualizat cu detaliile calatoriei de intoarcere." },
-      "bookingUrl": "https://www.flixbus.com",
-      "planB": { "en": "If the coach is full, train back via Martigny, Brig, Milan.", "ro": "Daca autocarul e plin, tren prin Martigny, Brig, Milano." }
+      "notes": { "en": "STILL TO BOOK. Book early: French school holidays start 19 Dec.\n\nRoute: BlaBlaCar Bus, direct, Chamonix Sud coach station (avenue de Courmayeur) through the Mont Blanc tunnel to Milan Bergamo airport. Departs 13:30, arrives 18:40, about 5h10.\n\nGetting there: leave the flat about 12:45. Train Les Houches to Chamonix (free with the Carte d'Hôte), then about 10 min on foot from Chamonix station to Chamonix Sud. Be at the stop 15 min early with the QR ticket ready.\n\nAt Bergamo: Anca W4 3552 at 22:30; Glen Ryanair to Stansted.", "ro": "ÎNCĂ DE REZERVAT. Rezervați din timp: vacanța școlară franceză începe pe 19 dec.\n\nTraseu: BlaBlaCar Bus, direct, autogara Chamonix Sud (avenue de Courmayeur) prin tunelul Mont Blanc până la aeroportul Bergamo. Plecare 13:30, sosire 18:40, ~5h10.\n\nCum ajungeți: plecați din apartament pe la 12:45. Tren Les Houches - Chamonix (gratuit cu Carte d'Hôte), apoi ~10 min pe jos de la gara Chamonix la Chamonix Sud. Fiți la stație cu 15 min înainte, cu biletul QR pregătit.\n\nLa Bergamo: Anca W4 3552 la 22:30; Glen Ryanair spre Stansted." },
+      "ticket": "return-ticket",
+      "bookingUrl": "https://www.blablacar.co.uk/bus",
+      "planB": { "en": "Coach cancelled or tunnel shut? 12:28 Mont-Blanc Express Chamonix to Martigny, train to Brig, 15:41 EC 45 Brig to Milano Centrale (17:50), then airport coach to Bergamo.", "ro": "Autocar anulat sau tunel închis? 12:28 Mont-Blanc Express Chamonix - Martigny, tren până la Brig, 15:41 EC 45 Brig - Milano Centrale (17:50), apoi autocar spre aeroportul Bergamo." }
     }
   ],
   "phrases": [
@@ -383,11 +428,12 @@
   "walletItems": [
     { "id": "ryanair-glen", "stepId": "glen-stansted", "label": { "en": "Ryanair — Glen", "ro": "Ryanair — Glen" } },
     { "id": "w4-3551", "stepId": "w4-3551", "label": { "en": "Wizz Air W4 3551 — Anca", "ro": "Wizz Air W4 3551 — Anca" } },
-    { "id": "hotel-milan", "stepId": "hotel-checkin", "label": { "en": "Milan hotel booking", "ro": "Rezervare hotel Milano" } },
+    { "id": "hotel-milan", "stepId": "hotel-checkin", "label": { "en": "Bergamo hotel booking", "ro": "Rezervare hotel Bergamo" } },
+    { "id": "trenord", "stepId": "trenord-bergamo-milano", "label": { "en": "Trenord Bergamo → Milano Centrale", "ro": "Trenord Bergamo → Milano Centrale" } },
     { "id": "ec60", "stepId": "ec60", "label": { "en": "EuroCity EC 60 ticket", "ro": "Bilet EuroCity EC 60" } },
     { "id": "mbe-ticket", "stepId": "mbe-martigny-vallorcine", "label": { "en": "Mont-Blanc Express ticket", "ro": "Bilet Mont-Blanc Express" } },
     { "id": "accommodation-lh", "stepId": "arrive-lh", "label": { "en": "Les Houches booking", "ro": "Rezervare Les Houches" } },
-    { "id": "return-ticket", "stepId": "return", "label": { "en": "Return ticket", "ro": "Bilet retur" } }
+    { "id": "return-ticket", "stepId": "return", "label": { "en": "BlaBlaCar Bus — Chamonix → Bergamo", "ro": "BlaBlaCar Bus — Chamonix → Bergamo" } }
   ],
   "weather": {
     "note": {

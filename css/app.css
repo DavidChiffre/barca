@@ -264,7 +264,7 @@ main {
 .detail-sheet h3 { font-size: 14px; color: var(--muted); margin: 16px 0 8px; text-transform: uppercase; letter-spacing: 1px; }
 .detail-row { padding: 6px 0; font-size: 14px; border-bottom: 1px solid var(--border); }
 .detail-row strong { color: var(--muted); margin-right: 8px; font-weight: 400; text-transform: uppercase; font-size: 11px; letter-spacing: 0.5px; }
-.detail-notes { padding: 12px 0; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.detail-notes { padding: 12px 0; font-size: 14px; line-height: 1.5; color: var(--muted); white-space: pre-line; }
 .detail-planb { background: var(--raised); padding: 12px; border-radius: var(--radius); margin: 8px 0; }
 .detail-planb strong { color: var(--accent); }
 .detail-planb p { color: var(--muted); font-size: 14px; margin-top: 6px; }
