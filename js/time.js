@@ -22,7 +22,7 @@ export function stepDepart(step, tz) {
 }
 
 export function stepArrive(step, tz) {
-  return step.arrive ? parseLocalTime(step.day, step.arrive, step.arriveTz || tz) : null;
+  return step.arrive ? parseLocalTime(step.arriveDay || step.day, step.arrive, step.arriveTz || tz) : null;
 }
 
 export function stepRefTime(step, tz) {
