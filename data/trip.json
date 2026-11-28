@@ -302,13 +302,16 @@
     {
       "id": "chamonix-trip",
       "day": "2026-12-19",
-      "depart": "08:30",
+      "depart": "08:50",
       "approximate": true,
       "mode": "train",
-      "title": { "en": "Aiguille du Midi + Chamonix", "ro": "Aiguille du Midi + Chamonix" },
+      "title": { "en": "Aiguille du Midi — booked 10:10 slot", "ro": "Aiguille du Midi — tura rezervată 10:10" },
       "from": "les-houches-gare",
       "to": "aiguille-du-midi",
-      "notes": { "en": "Aiguille du Midi opens today (Dec 19)! Cable car 8:10–16:30, last round trip at 15:00 — go early. 3,842 m summit with Mont Blanc panorama. Then walk to the Montenvers rack railway for Mer de Glace (last departure 14:30). Chamonix Christmas market likely open from today too — mulled wine, raclette, crêpes on Place du Triangle de l'Amitié.", "ro": "Aiguille du Midi se deschide azi (19 dec)! Telecabina 8:10–16:30, ultima tura dus-intors la 15:00 — mergi devreme. Varf la 3.842 m cu panorama Mont Blanc. Apoi mergi la Montenvers cu trenul cu cremaliera spre Mer de Glace (ultima plecare 14:30). Targul de Craciun din Chamonix probabil deschis de azi — vin fiert, raclette, clatite pe Place du Triangle de l'Amitié." }
+      "notes": { "en": "BOOKED: Aiguille du Midi cable car reservation for both of you, Sat 19 Dec at 10:10 (slot no. 33). The 2-day 100% pedestrian pass covers 19 and 20 Dec: 122 EUR each, 244 EUR for two, paid, non-refundable.\n\nBEFORE THE LIFT: collect the hands-free cards at a Compagnie du Mont-Blanc withdrawal point by scanning the QR code from the order email (also saved to Google/Apple Wallet). Allow time for this.\n\nGETTING THERE: train Les Houches to Chamonix (free with the Carte d'Hôte), about 15 min, then about 10 min on foot to the Aiguille du Midi station. Aim to be there by 09:45.\n\nAT THE TOP: 3,842 m, about 20 min up via Plan de l'Aiguille. Step into the Void first. Last return 15:00. Montenvers / Mer de Glace and the Chamonix Christmas market afterwards if there's time.", "ro": "REZERVAT: telecabina Aiguille du Midi pentru amândoi, sâmbătă 19 dec la 10:10 (tura nr. 33). Abonamentul pietonal de 2 zile acoperă 19 și 20 dec: 122 EUR de persoană, 244 EUR pentru doi, plătit, nerambursabil.\n\nÎNAINTE DE TELECABINĂ: ridicați cardurile hands-free de la un punct Compagnie du Mont-Blanc scanând codul QR din emailul comenzii (salvat și în Google/Apple Wallet). Lăsați timp pentru asta.\n\nCUM AJUNGEȚI: tren Les Houches - Chamonix (gratuit cu Carte d'Hôte), ~15 min, apoi ~10 min pe jos până la stația Aiguille du Midi. Fiți acolo până la 09:45.\n\nSUS: 3.842 m, ~20 min de urcare prin Plan de l'Aiguille. Întâi Step into the Void. Ultima coborâre la 15:00. Apoi Montenvers / Mer de Glace și târgul de Crăciun din Chamonix, dacă e timp." },
+      "ticket": "lift-pass",
+      "bookingUrl": "https://www.montblancnaturalresort.com/en",
+      "planB": { "en": "Cloudy or windy on the 19th? The pass also covers Sunday 20 Dec. The slot booking can be cancelled free from the order email and rebooked for Sunday; check webcams and lift status first thing.", "ro": "Înnorat sau vânt pe 19? Abonamentul acoperă și duminică 20 dec. Rezervarea turei se poate anula gratuit din emailul comenzii și refăcut pentru duminică; verificați camerele web și starea telecabinei dimineața." }
     },
     {
       "id": "mountain-3",
@@ -457,6 +460,7 @@
     { "id": "trenord", "stepId": "trenord-bergamo-milano", "label": { "en": "Trenord Bergamo → Milano Centrale", "ro": "Trenord Bergamo → Milano Centrale" } },
     { "id": "ec60", "stepId": "ec60", "label": { "en": "EuroCity EC 60 ticket", "ro": "Bilet EuroCity EC 60" } },
     { "id": "mbe-ticket", "stepId": "mbe-martigny-vallorcine", "label": { "en": "Mont-Blanc Express ticket", "ro": "Bilet Mont-Blanc Express" } },
+    { "id": "lift-pass", "stepId": "chamonix-trip", "label": { "en": "Mont Blanc 2-day pedestrian pass + Aiguille du Midi 10:10", "ro": "Abonament pietonal 2 zile + Aiguille du Midi 10:10" } },
     { "id": "accommodation-lh", "stepId": "arrive-lh", "label": { "en": "Les Houches booking", "ro": "Rezervare Les Houches" } },
     { "id": "return-ticket", "stepId": "return", "label": { "en": "BlaBlaCar Bus — Chamonix → Bergamo", "ro": "BlaBlaCar Bus — Chamonix → Bergamo" } },
     { "id": "w4-3552-return", "stepId": "w4-3552", "label": { "en": "Wizz Air W4 3552 — Anca", "ro": "Wizz Air W4 3552 — Anca" } }
