@@ -152,7 +152,7 @@
       "title": { "en": "Glen: Ryanair to Bergamo", "ro": "Glen: Ryanair spre Bergamo" },
       "from": "bgy",
       "to": "bgy",
-      "notes": { "en": "Any flight landing before Anca's. Update time when booked. Glen waits at arrivals.", "ro": "Orice zbor care aterizeaza inaintea Ancai. Actualizeaza ora. Glen asteapta la sosiri." },
+      "notes": { "en": "Flight number and times still to add. Glen waits at arrivals for Anca.\n\nPARKING (booked): Stansted Mid Stay, in Wed 16 Dec 15:00, out Tue 22 Dec 01:00, 68.99 GBP. Entrance off Bassington Roundabout, Thremhall Avenue, CM24 1PZ. Number-plate barrier: keep the ticket it gives you, you need it to get out. Transfer bus to the terminal. Bring the booking confirmation. Up to 6 hours free overstay at the car park's discretion if the flight home is late.", "ro": "Numărul zborului și orele încă de adăugat. Glen o așteaptă pe Anca la sosiri.\n\nPARCARE (rezervată): Stansted Mid Stay, intrare mie 16 dec 15:00, ieșire mar 22 dec 01:00, 68,99 GBP." },
       "ticket": "ryanair-glen",
       "bookingUrl": "https://www.ryanair.com"
     },
