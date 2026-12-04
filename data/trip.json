@@ -1,6 +1,6 @@
 {
   "trip": "Barca",
-  "version": "2026-11-28",
+  "version": "2026-12-04",
   "defaultTimezone": "Europe/Rome",
   "days": [
     { "date": "2026-12-16", "label": { "en": "Fly in", "ro": "Zborul" }, "journey": "A" },
@@ -131,8 +131,8 @@
     {
       "id": "chamonix-sud",
       "name": { "en": "Chamonix Sud coach station", "ro": "Gara autocar Chamonix Sud" },
-      "lat": 45.9200, "lng": 6.8680,
-      "note": { "en": "Return coaches to Bergamo", "ro": "Autocarele de retur spre Bergamo" }
+      "lat": 45.9173, "lng": 6.8668,
+      "note": { "en": "234 avenue de Courmayeur. BlaBlaCar Bus to Bergamo, 13:20 on 21 Dec", "ro": "234 avenue de Courmayeur. BlaBlaCar Bus spre Bergamo, 13:20 pe 21 dec" }
     },
     {
       "id": "brevent",
@@ -314,7 +314,7 @@
       "title": { "en": "Aiguille du Midi — booked 10:10 slot", "ro": "Aiguille du Midi — tura rezervată 10:10" },
       "from": "les-houches-gare",
       "to": "aiguille-du-midi",
-      "notes": { "en": "BOOKED: Aiguille du Midi cable car reservation for both of you, Sat 19 Dec at 10:10 (slot no. 33). The 2-day 100% pedestrian pass covers 19 and 20 Dec: 122 EUR each, 244 EUR for two, paid, non-refundable.\n\nBEFORE THE LIFT: collect the hands-free cards at a Compagnie du Mont-Blanc withdrawal point by scanning the QR code from the order email (also saved to Google/Apple Wallet). Allow time for this.\n\nGETTING THERE: train Les Houches to Chamonix (free with the Carte d'Hôte), about 15 min, then about 10 min on foot to the Aiguille du Midi station. Aim to be there by 09:45.\n\nAT THE TOP: 3,842 m, about 20 min up via Plan de l'Aiguille. Step into the Void first. Last return 15:00. Montenvers / Mer de Glace and the Chamonix Christmas market afterwards if there's time.", "ro": "REZERVAT: telecabina Aiguille du Midi pentru amândoi, sâmbătă 19 dec la 10:10 (tura nr. 33). Abonamentul pietonal de 2 zile acoperă 19 și 20 dec: 122 EUR de persoană, 244 EUR pentru doi, plătit, nerambursabil.\n\nÎNAINTE DE TELECABINĂ: ridicați cardurile hands-free de la un punct Compagnie du Mont-Blanc scanând codul QR din emailul comenzii (salvat și în Google/Apple Wallet). Lăsați timp pentru asta.\n\nCUM AJUNGEȚI: tren Les Houches - Chamonix (gratuit cu Carte d'Hôte), ~15 min, apoi ~10 min pe jos până la stația Aiguille du Midi. Fiți acolo până la 09:45.\n\nSUS: 3.842 m, ~20 min de urcare prin Plan de l'Aiguille. Întâi Step into the Void. Ultima coborâre la 15:00. Apoi Montenvers / Mer de Glace și târgul de Crăciun din Chamonix, dacă e timp." },
+      "notes": { "en": "BOOKED: Aiguille du Midi cable car reservation for both of you, Sat 19 Dec at 10:10 (slot no. 33). The 2-day 100% pedestrian pass covers 19 and 20 Dec: 122 EUR each, 244 EUR for two, paid, non-refundable.\n\nBEFORE THE LIFT: collect the hands-free cards at a Compagnie du Mont-Blanc withdrawal point by scanning the QR code from the order email (also saved to Google/Apple Wallet). Allow time for this. Keep the order email until the end of the stay: you need it if a card is lost or stops working.\n\nVALLEY BUS: the pass also gives free daytime rides on the Chamonix valley ski bus; scan it at the terminal inside the bus.\n\nGETTING THERE: train Les Houches to Chamonix (free with the Carte d'Hôte), about 15 min, then about 10 min on foot to the Aiguille du Midi station. Aim to be there by 09:45.\n\nAT THE TOP: 3,842 m, about 20 min up via Plan de l'Aiguille. Step into the Void first. Last return 15:00. Montenvers / Mer de Glace and the Chamonix Christmas market afterwards if there's time.", "ro": "REZERVAT: telecabina Aiguille du Midi pentru amândoi, sâmbătă 19 dec la 10:10 (tura nr. 33). Abonamentul pietonal de 2 zile acoperă 19 și 20 dec: 122 EUR de persoană, 244 EUR pentru doi, plătit, nerambursabil.\n\nÎNAINTE DE TELECABINĂ: ridicați cardurile hands-free de la un punct Compagnie du Mont-Blanc scanând codul QR din emailul comenzii (salvat și în Google/Apple Wallet). Lăsați timp pentru asta. Păstrați emailul comenzii până la sfârșitul șederii: e necesar dacă un card se pierde sau nu funcționează.\n\nAUTOBUZUL DIN VALE: abonamentul dă și acces gratuit ziua în autobuzul de schi din valea Chamonix; scanați-l la terminalul din autobuz.\n\nCUM AJUNGEȚI: tren Les Houches - Chamonix (gratuit cu Carte d'Hôte), ~15 min, apoi ~10 min pe jos până la stația Aiguille du Midi. Fiți acolo până la 09:45.\n\nSUS: 3.842 m, ~20 min de urcare prin Plan de l'Aiguille. Întâi Step into the Void. Ultima coborâre la 15:00. Apoi Montenvers / Mer de Glace și târgul de Crăciun din Chamonix, dacă e timp." },
       "ticket": "lift-pass",
       "bookingUrl": "https://www.montblancnaturalresort.com/en",
       "planB": { "en": "Cloudy or windy on the 19th? The pass also covers Sunday 20 Dec. The slot booking can be cancelled free from the order email and rebooked for Sunday; check webcams and lift status first thing.", "ro": "Înnorat sau vânt pe 19? Abonamentul acoperă și duminică 20 dec. Rezervarea turei se poate anula gratuit din emailul comenzii și refăcut pentru duminică; verificați camerele web și starea telecabinei dimineața." }
@@ -331,16 +331,15 @@
     {
       "id": "return",
       "day": "2026-12-21",
-      "depart": "13:30",
-      "arrive": "18:40",
-      "approximate": true,
+      "depart": "13:20",
+      "arrive": "18:30",
       "mode": "coach",
-      "title": { "en": "BlaBlaCar Bus to Bergamo airport (NOT YET BOOKED)", "ro": "BlaBlaCar Bus spre aeroportul Bergamo (ÎNCĂ NEREZERVAT)" },
+      "title": { "en": "BlaBlaCar Bus to Bergamo airport — booked", "ro": "BlaBlaCar Bus spre aeroportul Bergamo — rezervat" },
       "from": "chamonix-sud",
       "to": "bgy",
-      "notes": { "en": "STILL TO BOOK. Book early: French school holidays start 19 Dec.\n\nRoute: BlaBlaCar Bus, direct, Chamonix Sud coach station (avenue de Courmayeur) through the Mont Blanc tunnel to Milan Bergamo airport. Departs 13:30, arrives 18:40, about 5h10.\n\nGetting there: leave the flat about 12:45. Train Les Houches to Chamonix (free with the Carte d'Hôte), then about 10 min on foot from Chamonix station to Chamonix Sud. Be at the stop 15 min early with the QR ticket ready.\n\nAt Bergamo: Anca W4 3552 at 22:30; Glen Ryanair to Stansted.", "ro": "ÎNCĂ DE REZERVAT. Rezervați din timp: vacanța școlară franceză începe pe 19 dec.\n\nTraseu: BlaBlaCar Bus, direct, autogara Chamonix Sud (avenue de Courmayeur) prin tunelul Mont Blanc până la aeroportul Bergamo. Plecare 13:30, sosire 18:40, ~5h10.\n\nCum ajungeți: plecați din apartament pe la 12:45. Tren Les Houches - Chamonix (gratuit cu Carte d'Hôte), apoi ~10 min pe jos de la gara Chamonix la Chamonix Sud. Fiți la stație cu 15 min înainte, cu biletul QR pregătit.\n\nLa Bergamo: Anca W4 3552 la 22:30; Glen Ryanair spre Stansted." },
+      "notes": { "en": "BOOKED for both of you: BlaBlaCar Bus 1727 (towards Brescia), Mon 21 Dec. Departs 13:20 from Chamonix Sud coach station, 234 avenue de Courmayeur; arrives Milan Bergamo airport 18:30. Seats 10A (Glen) and 10B (Anca). 39.98 EUR for two, paid. Tickets are the PDFs in Glen's BlaBlaCar email of 4 Dec; manage or change via the BlaBlaCar app with the booking reference.\n\nGetting there: leave the flat about 12:35. Train Les Houches to Chamonix (free with the Carte d'Hôte), then about 10 min on foot from Chamonix station to Chamonix Sud. Be at the stop by 13:05 (15 min early) with the ticket ready.\n\nBring passport or ID: the bus crosses into Italy through the Mont Blanc tunnel and there are border checks.\n\nAt Bergamo: about 3h40 before Glen's FR2739 (22:10) and 4h before Anca's W4 3552 (22:30).", "ro": "REZERVAT pentru amândoi: BlaBlaCar Bus 1727 (spre Brescia), luni 21 dec. Plecare 13:20 din autogara Chamonix Sud, 234 avenue de Courmayeur; sosire aeroportul Milano Bergamo 18:30. Locurile 10A (Glen) și 10B (Anca). 39,98 EUR pentru doi, plătit. Biletele sunt PDF-urile din emailul BlaBlaCar al lui Glen din 4 dec; modificări prin aplicația BlaBlaCar cu codul rezervării.\n\nCum ajungeți: plecați din apartament pe la 12:35. Tren Les Houches - Chamonix (gratuit cu Carte d'Hôte), apoi ~10 min pe jos de la gara Chamonix la Chamonix Sud. Fiți la stație până la 13:05 (cu 15 min înainte), cu biletul pregătit.\n\nLuați pașaportul sau buletinul: autobuzul trece în Italia prin tunelul Mont Blanc și există controale la frontieră.\n\nLa Bergamo: ~3h40 până la FR2739 al lui Glen (22:10) și 4h până la W4 3552 al Ancăi (22:30)." },
       "ticket": "return-ticket",
-      "bookingUrl": "https://www.blablacar.co.uk/bus",
+      "bookingUrl": "https://www.blablacar.fr/",
       "planB": { "en": "Coach cancelled or tunnel shut? 12:28 Mont-Blanc Express Chamonix to Martigny, train to Brig, 15:41 EC 45 Brig to Milano Centrale (17:50), then airport coach to Bergamo.", "ro": "Autocar anulat sau tunel închis? 12:28 Mont-Blanc Express Chamonix - Martigny, tren până la Brig, 15:41 EC 45 Brig - Milano Centrale (17:50), apoi autocar spre aeroportul Bergamo." }
     },
     {
@@ -368,7 +367,7 @@
       "title": { "en": "Glen: Ryanair FR2739 to Stansted", "ro": "Glen: Ryanair FR2739 spre Stansted" },
       "from": "bgy",
       "to": "stn",
-      "notes": { "en": "Departs Bergamo 22:10, lands Stansted about 23:15 UK time (usual 2h05 flight). After the 18:40 coach, about 3.5 hours at the airport. Digital boarding pass in the Ryanair app only. Car park exit booked to 01:00, with up to 6 hours free overstay at the car park's discretion.", "ro": "Plecare din Bergamo 22:10, aterizare la Stansted ~23:15 ora UK. Biletul de îmbarcare doar în aplicația Ryanair." },
+      "notes": { "en": "Departs Bergamo 22:10, lands Stansted about 23:15 UK time (usual 2h05 flight). After the 18:30 coach, about 3h40 at the airport. Digital boarding pass in the Ryanair app only. Car park exit booked to 01:00, with up to 6 hours free overstay at the car park's discretion.", "ro": "Plecare din Bergamo 22:10, aterizare la Stansted ~23:15 ora UK. Biletul de îmbarcare doar în aplicația Ryanair." },
       "ticket": "ryanair-glen",
       "bookingUrl": "https://www.ryanair.com"
     }
@@ -496,7 +495,7 @@
     { "id": "mbe-ticket", "stepId": "mbe-martigny-vallorcine", "label": { "en": "Mont-Blanc Express ticket", "ro": "Bilet Mont-Blanc Express" } },
     { "id": "lift-pass", "stepId": "chamonix-trip", "label": { "en": "Mont Blanc 2-day pedestrian pass + Aiguille du Midi 10:10", "ro": "Abonament pietonal 2 zile + Aiguille du Midi 10:10" } },
     { "id": "accommodation-lh", "stepId": "arrive-lh", "label": { "en": "Les Houches booking", "ro": "Rezervare Les Houches" } },
-    { "id": "return-ticket", "stepId": "return", "label": { "en": "BlaBlaCar Bus — Chamonix → Bergamo", "ro": "BlaBlaCar Bus — Chamonix → Bergamo" } },
+    { "id": "return-ticket", "stepId": "return", "label": { "en": "BlaBlaCar Bus 13:20 Chamonix → Bergamo — seats 10A/10B", "ro": "BlaBlaCar Bus 13:20 Chamonix → Bergamo — locurile 10A/10B" } },
     { "id": "w4-3552-return", "stepId": "w4-3552", "label": { "en": "Wizz Air W4 3552 — Anca", "ro": "Wizz Air W4 3552 — Anca" } }
   ],
   "weather": {

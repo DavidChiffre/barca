@@ -1,4 +1,4 @@
-const CACHE = 'barca-v24';
+const CACHE = 'barca-v25';
 const TILES = 'barca-tiles-v1';
 const SHELL = [
   './',
