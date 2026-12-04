@@ -190,7 +190,7 @@ async function showViewer(id) {
   const overlay = document.getElementById('detail-overlay');
   let content;
   if (file.type === 'application/pdf') {
-    content = `<iframe src="${file.data}" class="viewer-frame"></iframe>`;
+    content = `<div class="viewer-pages"><p class="viewer-loading">Loading…</p></div>`;
   } else {
     content = `<img src="${file.data}" class="viewer-img" alt="${file.name}">`;
   }
@@ -208,6 +208,53 @@ async function showViewer(id) {
     overlay.querySelector('.viewer').classList.toggle('bright');
   });
   overlay.addEventListener('click', e => { if (e.target === overlay) overlay.classList.add('hidden'); });
+  if (file.type === 'application/pdf') renderPdf(file.data, overlay.querySelector('.viewer-pages'));
+}
+
+// Render every page of a PDF to canvases. iOS shows only the first page of a
+// PDF in an iframe, which hid the second passenger's ticket.
+let pdfjsLoading = null;
+function loadPdfjs() {
+  if (window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
+  if (!pdfjsLoading) {
+    pdfjsLoading = new Promise((resolve, reject) => {
+      const s = document.createElement('script');
+      s.src = './vendor/pdfjs/pdf.min.js';
+      s.onload = () => {
+        window.pdfjsLib.GlobalWorkerOptions.workerSrc = './vendor/pdfjs/pdf.worker.min.js';
+        resolve(window.pdfjsLib);
+      };
+      s.onerror = () => { pdfjsLoading = null; reject(new Error('pdf.js failed to load')); };
+      document.head.appendChild(s);
+    });
+  }
+  return pdfjsLoading;
+}
+
+async function renderPdf(dataUrl, container) {
+  try {
+    const pdfjs = await loadPdfjs();
+    const bin = atob(dataUrl.slice(dataUrl.indexOf(',') + 1));
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    const doc = await pdfjs.getDocument({ data: bytes }).promise;
+    container.innerHTML = '';
+    const ratio = Math.min(window.devicePixelRatio || 1, 3);
+    const width = container.clientWidth || window.innerWidth;
+    for (let n = 1; n <= doc.numPages; n++) {
+      const page = await doc.getPage(n);
+      const base = page.getViewport({ scale: 1 });
+      const viewport = page.getViewport({ scale: (width / base.width) * ratio });
+      const canvas = document.createElement('canvas');
+      canvas.className = 'viewer-page';
+      canvas.width = viewport.width;
+      canvas.height = viewport.height;
+      container.appendChild(canvas);
+      await page.render({ canvasContext: canvas.getContext('2d'), viewport }).promise;
+    }
+  } catch {
+    container.innerHTML = `<iframe src="${dataUrl}" class="viewer-frame"></iframe>`;
+  }
 }
 
 export async function openTicket(ticketId) {

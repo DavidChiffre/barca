@@ -1,4 +1,4 @@
-const CACHE = 'barca-v28';
+const CACHE = 'barca-v29';
 const TILES = 'barca-tiles-v1';
 const SHELL = [
   './',
@@ -18,6 +18,8 @@ const SHELL = [
   './js/checklist.js',
   './js/alerts.js',
   './js/sync.js',
+  './vendor/pdfjs/pdf.min.js',
+  './vendor/pdfjs/pdf.worker.min.js',
   './i18n/en.json',
   './i18n/ro.json',
   './data/trip.json',
