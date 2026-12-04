@@ -488,6 +488,7 @@
   },
   "walletItems": [
     { "id": "ryanair-glen", "stepId": "glen-stansted", "label": { "en": "Ryanair FR2734 / FR2739 — Glen", "ro": "Ryanair FR2734 / FR2739 — Glen" } },
+    { "id": "stansted-parking", "stepId": "glen-stansted", "label": { "en": "Stansted Mid Stay parking — Glen", "ro": "Parcare Stansted Mid Stay — Glen" } },
     { "id": "w4-3551", "stepId": "w4-3551", "label": { "en": "Wizz Air W4 3551 — Anca", "ro": "Wizz Air W4 3551 — Anca" } },
     { "id": "hotel-milan", "stepId": "hotel-checkin", "label": { "en": "Bergamo hotel booking", "ro": "Rezervare hotel Bergamo" } },
     { "id": "trenord", "stepId": "trenord-bergamo-milano", "label": { "en": "Trenord Bergamo → Milano Centrale", "ro": "Trenord Bergamo → Milano Centrale" } },
