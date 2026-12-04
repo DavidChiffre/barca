@@ -41,7 +41,83 @@ async function deleteFile(id) {
   });
 }
 
-export async function initWallet(el) { await render(el); }
+async function listLocalIds() {
+  const db = await openDB();
+  return new Promise(resolve => {
+    const req = db.transaction(STORE, 'readonly').objectStore(STORE).getAllKeys();
+    req.onsuccess = () => resolve(req.result || []);
+    req.onerror = () => resolve([]);
+  });
+}
+
+// --- Cross-device sync through the same-origin Pages Function (/api/files) ---
+
+const filesEndpoint = () => window.BARCA_CONFIG?.filesEndpoint || null;
+const apiOpts = extra => Object.assign({ credentials: 'same-origin', redirect: 'manual' }, extra);
+
+async function api(path, opts) {
+  const base = filesEndpoint();
+  if (!base) return null;
+  try {
+    const resp = await fetch(base + path, apiOpts(opts));
+    if (!resp.ok || !(resp.headers.get('Content-Type') || '').includes('json')) return null;
+    return await resp.json();
+  } catch { return null; }
+}
+
+async function remotePut(id, rec) {
+  const res = await api('/' + id, {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ name: rec.name, type: rec.type, data: rec.data, updated_at: rec.updated_at })
+  });
+  if (res?.ok) await saveFile(id, { ...rec, synced: true });
+  return !!res?.ok;
+}
+
+async function remoteFetch(id) {
+  const res = await api('/' + id, { headers: { Accept: 'application/json' } });
+  if (!res?.data) return null;
+  const rec = { name: res.name, type: res.type, data: res.data, updated_at: res.updated_at || 0, synced: true };
+  await saveFile(id, rec);
+  return rec;
+}
+
+let syncing = null;
+async function syncFiles() {
+  const list = await api('', { headers: { Accept: 'application/json' } });
+  if (!list?.files) return false;
+  let changed = false;
+  for (const [id, meta] of Object.entries(list.files)) {
+    const local = await getFile(id);
+    if (!local || (local.updated_at || 0) < (meta.updated_at || 0)) {
+      if (await remoteFetch(id)) changed = true;
+    } else if (!local.synced && (local.updated_at || 0) > (meta.updated_at || 0)) {
+      await remotePut(id, local);
+    }
+  }
+  for (const id of await listLocalIds()) {
+    if (list.files[id]) continue;
+    const local = await getFile(id);
+    if (!local) continue;
+    if (local.synced) { await deleteFile(id); changed = true; }
+    else await remotePut(id, { ...local, updated_at: local.updated_at || Date.now() });
+  }
+  return changed;
+}
+
+export async function initWallet(el) {
+  if (!el.dataset.walletReady) {
+    el.dataset.walletReady = '1';
+    el.addEventListener('click', handleClick);
+    el.addEventListener('change', handleImport);
+  }
+  await render(el);
+  if (!syncing) {
+    syncing = syncFiles().finally(() => { syncing = null; });
+    if (await syncing) await render(el);
+  }
+}
 
 async function render(el) {
   const items = getWalletItems();
@@ -78,8 +154,6 @@ async function render(el) {
   }
 
   el.innerHTML = html;
-  el.addEventListener('click', handleClick);
-  el.addEventListener('change', handleImport);
 }
 
 async function handleClick(e) {
@@ -87,7 +161,12 @@ async function handleClick(e) {
   if (!btn) return;
   const { action, id } = btn.dataset;
   if (action === 'view') showViewer(id);
-  if (action === 'delete') { await deleteFile(id); await render(e.currentTarget); }
+  if (action === 'delete') {
+    if (!confirm('Remove this ticket from the wallet on all devices?')) return;
+    await deleteFile(id);
+    api('/' + id, { method: 'DELETE' });
+    await render(e.currentTarget);
+  }
 }
 
 async function handleImport(e) {
@@ -95,15 +174,18 @@ async function handleImport(e) {
   if (!input?.files?.length) return;
   const file = input.files[0];
   const reader = new FileReader();
+  const el = e.currentTarget;
   reader.onload = async () => {
-    await saveFile(input.dataset.id, { name: file.name, type: file.type, data: reader.result });
-    await render(e.currentTarget.closest('#tab-wallet'));
+    const rec = { name: file.name, type: file.type, data: reader.result, updated_at: Date.now(), synced: false };
+    await saveFile(input.dataset.id, rec);
+    await render(el);
+    remotePut(input.dataset.id, rec);
   };
   reader.readAsDataURL(file);
 }
 
 async function showViewer(id) {
-  const file = await getFile(id);
+  const file = (await getFile(id)) || (await remoteFetch(id));
   if (!file) return;
   const overlay = document.getElementById('detail-overlay');
   let content;
@@ -129,6 +211,6 @@ async function showViewer(id) {
 }
 
 export async function openTicket(ticketId) {
-  const file = await getFile(ticketId);
+  const file = (await getFile(ticketId)) || (await remoteFetch(ticketId));
   if (file) showViewer(ticketId);
 }
