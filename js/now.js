@@ -57,6 +57,7 @@ function render(el) {
 
   el.innerHTML = `
     <div class="now-card">
+      <div class="holiday-stamp" aria-label="${t('now.complete')}"><span>${t('now.complete')}</span></div>
       ${dualClock}
       <div class="now-mode">${MODE[step.mode] || '📍'}</div>
       ${statusLabel ? `<div class="now-status">${statusLabel}</div>` : ''}
